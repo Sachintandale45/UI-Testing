@@ -1,0 +1,6 @@
+module check1
+typeinfo appcheck1.qmltypes
+prefer :/check1/
+Main 1.0 Main.qml
+depends QtQuick
+

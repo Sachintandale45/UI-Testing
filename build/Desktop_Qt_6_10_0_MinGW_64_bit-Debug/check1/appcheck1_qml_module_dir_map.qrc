@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/check1">C:/NMSPL/qt_workspace/Check1/check1/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/check1</file>
+
+  </qresource>
+</RCC>
